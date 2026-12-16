@@ -1,0 +1,18 @@
+{
+  "demo": true,
+  "issue": "BACK1-5",
+  "cases": [
+    {
+      "name": "valid token",
+      "expected": 200
+    },
+    {
+      "name": "replayed token",
+      "expected": 401
+    },
+    {
+      "name": "expired token",
+      "expected": 401
+    }
+  ]
+}
